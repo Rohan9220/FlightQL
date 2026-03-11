@@ -1,0 +1,5 @@
+#SCHEMA:booking_id,passenger_id,flight_id,class,price,status
+B1001,1,101,economy,3500,cancelled
+B1002,1,101,economy,3500,confirmed
+B1003,2,101,economy,3500,confirmed
+B1004,4,101,economy,3500,confirmed

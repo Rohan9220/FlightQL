@@ -1,0 +1,9 @@
+#SCHEMA:id, source, destination, time, economy_seats, business_seats, economy_price, business_price
+101,Pune,Delhi,10:30,50,10,3500,8000
+103,Mumbai,Goa,19:00,60,12,2500,7000
+102,Mumbai,Solapur,16:00
+104,Hydrabad,Solapur,19:00,60,12,2500,7000
+105,Pune,Mumbai,09:30,80,20,2000,6000
+108,Mumbai,Goa,19:00,60,12,2500,7000
+109,Bangalore,Hyderabad,18:45,55,8,3000,7500
+110,Delhi,Chennai,21:15,70,15,4000,9000
